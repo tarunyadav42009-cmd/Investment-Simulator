@@ -1,4 +1,7 @@
-/*#include <iostream>
+/*
+Original Code:-
+
+#include <iostream>
 #include <stdlib.h>
 #include <ctime>
 #include <cmath>
@@ -150,6 +153,8 @@ I am an aspiring Software Engineer specializing in low-latency systems developme
  * @details Simulates investment growth across Stocks, Crypto, and Gold using a 
  * fixed principal amount, user-defined duration, and randomized market volatility.
  */
+
+// New Code with Modifications
 
 #include <iostream>
 #include <cstdlib> // Replaced <stdlib.h> with modern C++ standard library header
