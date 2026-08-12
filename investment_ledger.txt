@@ -1,0 +1,7 @@
+Asset Category      : Commodities (Gold)
+Initial Principal   : $123
+Duration Structured : 12 Year(s)
+Expected Yield Rate : 10%
+Delta Volatility    : 5%
+Final Ending Balance: $405.328
+----------------------------------------------------------
