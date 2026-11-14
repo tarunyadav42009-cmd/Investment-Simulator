@@ -5,3 +5,10 @@ Expected Yield Rate : 10%
 Delta Volatility    : 5%
 Final Ending Balance: $405.328
 ----------------------------------------------------------
+Asset Category      : Commodities (Gold)
+Initial Principal   : $90000
+Duration Structured : 9 Year(s)
+Expected Yield Rate : 10%
+Delta Volatility    : 4%
+Final Ending Balance: $220704
+----------------------------------------------------------
